@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  /* User requested ONLY Montserrat */
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Force headings to be tighter and punchier */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  letter-spacing: -0.04em;
+}
+
+/* Override mono utility to use Montserrat but keep numeric spacing if possible, or just standard */
+.font-mono {
+  font-family: var(--font-mono) !important;
+  /* font-variant-numeric: tabular-nums; <-- Optional: keep if we want aligned numbers still */
+  letter-spacing: -0.02em;
+}
